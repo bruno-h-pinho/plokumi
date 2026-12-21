@@ -115,3 +115,7 @@ InitTestScene*.unity*
 
 # Obsidian metadata
 /docs/.obsidian/
+
+# IDE metadata
+/.vscode/
+/.zed/
